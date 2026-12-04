@@ -45,3 +45,29 @@ Frontend runs on `http://localhost:5173`.
 ## Default Admin Login
 - **URL:** `http://localhost:5173/login`
 - **Email / Password:** Configured in `backend/.env` (`admin@portfolio.com` / `Admin@123`)
+
+## Screenshots
+
+### Home Page
+![Home Page](portfolio-screenshots/01-home-page.png)
+
+### About Me
+![About Page](portfolio-screenshots/02-about-page.png)
+
+### Skills
+![Skills Page](portfolio-screenshots/03-skills-page.png)
+
+### Projects
+![Projects Page](portfolio-screenshots/04-projects-page.png)
+
+### Education
+![Education Page](portfolio-screenshots/05-education-page.png)
+
+### Contact
+![Contact Page](portfolio-screenshots/06-contact-page.png)
+
+### Admin Login
+![Admin Login](portfolio-screenshots/07-admin-login.png)
+
+### Mobile Responsive View (390 × 844)
+<img src="portfolio-screenshots/09-mobile-responsive-view.png" alt="Mobile Responsive View" width="320" />
